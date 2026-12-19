@@ -1,0 +1,2 @@
+# Conserva los bytes originales de los manifiestos (LF en salidas, CRLF en salidas_windows)
+*.csv -text
