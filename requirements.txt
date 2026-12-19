@@ -1,0 +1,6 @@
+# Versiones con que se obtuvieron los resultados del Capítulo 8 (07/12/2026)
+scikit-learn==1.9.1
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+pytest==9.2.0

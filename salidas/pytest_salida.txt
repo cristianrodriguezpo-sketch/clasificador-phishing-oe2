@@ -1,0 +1,14 @@
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /tmp/venv/bin/python
+rootdir: /mnt/attach/project-files/proyecto-titulo/oe2
+collecting ... collected 8 items
+
+tests/test_pipeline.py::test_archivo_es_la_version_publicada PASSED      [ 12%]
+tests/test_pipeline.py::test_sin_solapamiento_de_correos_ni_grupos PASSED [ 25%]
+tests/test_pipeline.py::test_particion_reproducible_y_coincide_con_manifiesto PASSED [ 37%]
+tests/test_pipeline.py::test_ambas_clases_en_cada_pliegue_de_desarrollo PASSED [ 50%]
+tests/test_pipeline.py::test_entrada_solo_asunto_y_cuerpo PASSED         [ 62%]
+tests/test_pipeline.py::test_limpieza_elimina_artefactos PASSED          [ 75%]
+tests/test_pipeline.py::test_vocabulario_se_ajusta_solo_con_entrenamiento PASSED [ 87%]
+tests/test_pipeline.py::test_misma_prediccion_en_dos_ejecuciones PASSED  [100%]
+
+============================== 8 passed in 7.46s ===============================

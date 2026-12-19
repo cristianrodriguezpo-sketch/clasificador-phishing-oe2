@@ -1,0 +1,172 @@
+{
+  "entorno": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "so": "Windows-11-10.0.26300-SP0"
+  },
+  "archivo": {
+    "sha256": "656b2245d58da72d640680e5c2a168673a130b38607f2a427c773bbb167e995e",
+    "coincide_con_mendeley": true
+  },
+  "registros": 1395,
+  "columnas": 48,
+  "clases": {
+    "0": 664,
+    "1": 731
+  },
+  "asunto_vacio_por_clase": {
+    "0": 0,
+    "1": 3
+  },
+  "cuerpo_vacio_por_clase": {
+    "0": 0,
+    "1": 0
+  },
+  "longitud_cuerpo": {
+    "0": {
+      "mediana": 1100.5,
+      "p25": 617.75,
+      "p75": 1990.75,
+      "min": 1,
+      "max": 28630
+    },
+    "1": {
+      "mediana": 537.0,
+      "p25": 372.0,
+      "p75": 815.5,
+      "min": 8,
+      "max": 11282
+    }
+  },
+  "cuerpo_menor_20_caracteres_por_clase": {
+    "0": 1,
+    "1": 3
+  },
+  "fechas": {
+    "parseables": 1371,
+    "min": "2014-06-07",
+    "max": "2025-10-27"
+  },
+  "por_anio_y_clase": {
+    "2014": {
+      "0": 1
+    },
+    "2018": {
+      "0": 3
+    },
+    "2019": {
+      "0": 41,
+      "1": 1
+    },
+    "2020": {
+      "0": 160,
+      "1": 1
+    },
+    "2021": {
+      "0": 105,
+      "1": 16
+    },
+    "2022": {
+      "0": 90,
+      "1": 20
+    },
+    "2023": {
+      "0": 72,
+      "1": 55
+    },
+    "2024": {
+      "0": 104,
+      "1": 191
+    },
+    "2025": {
+      "0": 88,
+      "1": 423
+    }
+  },
+  "url_count_media_por_clase": {
+    "0": 8.47,
+    "1": 4.94
+  },
+  "proporcion_con_urls_metadato_por_clase": {
+    "0": 0.748,
+    "1": 0.962
+  },
+  "adjuntos_media_por_clase": {
+    "0": 0.715,
+    "1": 0.033
+  },
+  "proporcion_texto_con_url_visible_por_clase": {
+    "0": 0.503,
+    "1": 0.105
+  },
+  "idioma_heuristico": {
+    "es": 1371,
+    "en": 24
+  },
+  "idioma_heuristico_por_clase": {
+    "0": {
+      "es": 652,
+      "en": 12
+    },
+    "1": {
+      "es": 719,
+      "en": 12
+    }
+  },
+  "duplicados_exactos": {
+    "registros_en_grupos_duplicados": 0,
+    "grupos": 0,
+    "conflictos_de_etiqueta": 0
+  },
+  "casi_duplicados_jaccard_0_8": {
+    "grupos_totales": 1126,
+    "grupos_con_mas_de_un_correo": 99,
+    "correos_en_grupos_multiples": 368,
+    "grupo_mayor": 45,
+    "grupos_con_conflicto_de_etiqueta": 0,
+    "correos_en_grupos_con_conflicto": 0
+  },
+  "sensibilidad_umbral": {
+    "0.5": {
+      "grupos": 959,
+      "grupo_mayor": 50,
+      "correos_en_grupos_multiples": 577
+    },
+    "0.6": {
+      "grupos": 987,
+      "grupo_mayor": 48,
+      "correos_en_grupos_multiples": 548
+    },
+    "0.7": {
+      "grupos": 1030,
+      "grupo_mayor": 48,
+      "correos_en_grupos_multiples": 492
+    },
+    "0.9": {
+      "grupos": 1261,
+      "grupo_mayor": 24,
+      "correos_en_grupos_multiples": 186
+    }
+  },
+  "particion": {
+    "semilla": 42,
+    "desarrollo": 1116,
+    "prueba": 279,
+    "clases_desarrollo": {
+      "0": 532,
+      "1": 584
+    },
+    "clases_prueba": {
+      "0": 132,
+      "1": 147
+    },
+    "grupos_compartidos": 0,
+    "hash_compartidos": 0,
+    "max_jaccard_entre_particiones": 0.7917,
+    "sha256_manifiesto_desarrollo": "f00457b7b51339dbd34a33a45100c47d546a8c2a444cb6bb6bb965df90773dcc",
+    "sha256_manifiesto_prueba": "fd7621fe2d96f79dbbd2fbc45cc6dfb2c86196af243115136b624a6318511905"
+  }
+}
